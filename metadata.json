@@ -1,0 +1,6 @@
+{
+  "name": "Inspección Técnica de Obra",
+  "description": "Sistema de inspección técnica en obra para 6 Unidades Funcionales Autónomas con carga de planos PDF/imagen, georreferenciación de hallazgos y emisión de reportes.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
